@@ -1,7 +1,7 @@
 {
   "name": "@cto.af/generate-rules-table",
   "version": "2.0.2",
-  "description": "",
+  "description": "Generate a rules table in a eslint plugin's README.md",
   "main": "lib/index.js",
   "bin": {
     "generate-rules-table": "bin/generate-rules-table.js"
